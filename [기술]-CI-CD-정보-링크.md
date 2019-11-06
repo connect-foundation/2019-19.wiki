@@ -1,0 +1,11 @@
+# CI/CD ?
+- Teamcity
+- Travis
+    - 서버 필요하지 않음
+- Jenkins
+    - Jenkins는 젠킨스를 위한 서버가 필요함
+- [CI/CD의 이해](https://jhleed.tistory.com/130)
+- [Jenkins 설명](http://woowabros.github.io/experience/2018/06/26/bros-cicd.html)
+- [TravisCI 설명 -> 사진으로 이해 잘됨](https://calyfactory.github.io/android-slack-deploy/)
+- [Jenkins VS TravisCI](https://asfirstalways.tistory.com/304)
+- [SpringBoot로 TravisCI & AWS CodeDeploy 적용예시](https://jojoldu.tistory.com/265)
