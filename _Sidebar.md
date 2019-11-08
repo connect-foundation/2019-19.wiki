@@ -10,7 +10,7 @@
 <details>
 <summary>발표</summary>
 
-- [week1 피드백](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week1-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%9C%A4%EA%B2%BD%ED%98%B8%EB%8B%98))
+- [week1 피드백 (윤경호님)](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week1-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%9C%A4%EA%B2%BD%ED%98%B8%EB%8B%98))
 
 </details>
 
