@@ -1,4 +1,12 @@
 <details>
+<summary>팀</summary>
+
+- [규칙 (개발셋팅, 코딩컨벤션, 깃헙사용규칙)](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80%5D-%EA%B7%9C%EC%B9%99-(%EA%B0%9C%EB%B0%9C%EC%85%8B%ED%8C%85,-%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98,-%EA%B9%83%ED%97%99%EC%82%AC%EC%9A%A9%EA%B7%9C%EC%B9%99))
+- [그라운드 룰](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
+</details>
+
+<details>
 <summary>데일리 스크럼</summary>
 
 - [2019_11_05_화](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.05-(%ED%99%94))
