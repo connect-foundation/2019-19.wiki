@@ -31,7 +31,8 @@
 - [1차 제출](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-1%EC%B0%A8-%EC%A0%9C%EC%B6%9C)
 - [1차 피드백 질문](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-1%EC%B0%A8-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%A7%88%EB%AC%B8)
 - [2차 기획](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-2%EC%B0%A8-%EA%B8%B0%ED%9A%8D)
-- [유튜브 카테고리 종류](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A2%85%EB%A5%98)
+- [화면기획서](https://docs.google.com/presentation/d/1p-AFd_W4ztOOfMUtVEvS-XMbWqHR1cX-JWGfvMhTZZ4/edit#slide=id.p)
+- [프로토타입](https://ovenapp.io/view/4lc5QJfCZ1Z1lds0sluLYTrtFRR4SBcG#FEc5b)
 
 </details>
 
