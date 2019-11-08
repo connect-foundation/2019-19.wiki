@@ -26,3 +26,11 @@
 - [유튜브 카테고리 종류](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A2%85%EB%A5%98)
 
 </details>
+
+<details>
+<summary>정보</summary>
+
+- [CI, CD 관련 정보](https://github.com/connect-foundation/2019-19/wiki/%5B%EC%A0%95%EB%B3%B4%5D-CI,-CD-%EC%A0%95%EB%B3%B4-%EB%A7%81%ED%81%AC)
+- [유튜브 카테고리 종류](https://github.com/connect-foundation/2019-19/wiki/%5B%EC%A0%95%EB%B3%B4%5D-%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A2%85%EB%A5%98)
+
+</details>
