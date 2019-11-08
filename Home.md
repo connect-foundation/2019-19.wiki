@@ -14,8 +14,8 @@
 
 ## 기획
 - [아이디어 기획서](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-2%EC%B0%A8-%EA%B8%B0%ED%9A%8D)
-- [프로토타입](https://ovenapp.io/project/4lc5QJfCZ1Z1lds0sluLYTrtFRR4SBcG#FEc5b)
 - [화면기획서](https://docs.google.com/presentation/d/1p-AFd_W4ztOOfMUtVEvS-XMbWqHR1cX-JWGfvMhTZZ4/edit#slide=id.p)
+- [프로토타입](https://ovenapp.io/project/4lc5QJfCZ1Z1lds0sluLYTrtFRR4SBcG#FEc5b)
 - [기능목록 (깃헙이슈)](https://github.com/connect-foundation/2019-19/issues)
 
 ## 팀
