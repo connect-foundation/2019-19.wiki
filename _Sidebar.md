@@ -26,6 +26,13 @@
 </details>
 
 <details>
+<summary>스프린트 계획회의</summary>
+
+- [week1]()
+
+</details>
+
+<details>
 <summary>기획</summary>
 
 - [1차 기획](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-1%EC%B0%A8-%EA%B8%B0%ED%9A%8D)
