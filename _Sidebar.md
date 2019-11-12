@@ -56,4 +56,6 @@
 <details>
 <summary>학습</summary>
 
+- [Webpack, Babel 구성 및 설정](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-Webpack,-Babel-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%84%A4%EC%A0%95)
+
 </details>
