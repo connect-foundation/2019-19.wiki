@@ -13,8 +13,11 @@
 참고자료 : https://americanopeople.tistory.com/274
 - sync
     - db에 crud작업시 실시간으로 json 파일을 갱신시킴
+    - 많은양의 데이터 처리시에 속도저하 issue
 - async
     - 배치 파일을 이용하여 주기적으로 json 파일 갱신 수행
+    - 최신버전으로 데이터 갱신되지 않는 issue
+    - trade off 필요함.
 ## json 데이터 저장
 참고자료 : http://kimjmin.net/2015/04/using-es/
 - AWS s3처럼 object storage 이용하여 관리하는게 보편적인 방법임
