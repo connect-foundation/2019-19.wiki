@@ -24,3 +24,5 @@
 - tag_id (PK)
 - video_id (FK references Videos)
 - name
+
+![](https://i.imgur.com/WzcMssb.png)
