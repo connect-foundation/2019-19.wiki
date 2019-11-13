@@ -25,4 +25,4 @@
 - video_id (FK references Videos)
 - name
 
-![](https://i.imgur.com/WzcMssb.png)
+![](https://i.imgur.com/rgVsRcg.png)
