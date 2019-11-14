@@ -52,6 +52,7 @@
 - [화면기획서](https://docs.google.com/presentation/d/1p-AFd_W4ztOOfMUtVEvS-XMbWqHR1cX-JWGfvMhTZZ4/edit#slide=id.p)
 - [프로토타입](https://ovenapp.io/view/4lc5QJfCZ1Z1lds0sluLYTrtFRR4SBcG#FEc5b)
 - [DB설계](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-DB%EC%84%A4%EA%B3%84)
+- [아키텍쳐](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-(2019.11.14))
 
 </details>
 
