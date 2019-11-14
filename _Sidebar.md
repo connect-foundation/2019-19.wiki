@@ -36,6 +36,13 @@
 </details>
 
 <details>
+<summary>일반 회의</summary>
+
+- [2019.11.14 목](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%9A%8C%EC%9D%98%5D-11.14-(%EB%AA%A9))
+
+</details>
+
+<details>
 <summary>기획</summary>
 
 - [1차 기획](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%ED%9A%8D%5D-1%EC%B0%A8-%EA%B8%B0%ED%9A%8D)
