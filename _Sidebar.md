@@ -82,3 +82,9 @@
 - [elastic search를 위한 인프라](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-elastic-search-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 
 </details>
+
+<details>
+<summary>회고</summary>
+
+- [Week2 팀 회고](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week2)
+</details>
