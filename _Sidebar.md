@@ -8,10 +8,10 @@
 </details>
 
 <details>
-<summary>발표</summary>
+<summary>피드백</summary>
 
-- [week1 발표 피드백 (윤경호님)](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week1-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%9C%A4%EA%B2%BD%ED%98%B8%EB%8B%98))
-- [week2 데모시연 피드백 (신정수님)](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week2-%EB%8D%B0%EB%AA%A8%EC%8B%9C%EC%97%B0-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%8B%A0%EC%A0%95%EC%88%98%EB%8B%98))
+- [week1 발표 (윤경호)](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week1-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%9C%A4%EA%B2%BD%ED%98%B8%EB%8B%98))
+- [week2 데모시연 (신정수)](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%B0%9C%ED%91%9C%5D-week2-%EB%8D%B0%EB%AA%A8%EC%8B%9C%EC%97%B0-%ED%94%BC%EB%93%9C%EB%B0%B1-(%EC%8B%A0%EC%A0%95%EC%88%98%EB%8B%98))
 
 </details>
 
