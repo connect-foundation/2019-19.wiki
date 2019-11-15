@@ -15,6 +15,14 @@
 </details>
 
 <details>
+<summary>기술공유</summary>
+
+- [week2](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-week2)
+
+</details>
+
+
+<details>
 <summary>데일리 스크럼</summary>
 
 - [2019.11.05.화](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.05-(%ED%99%94))
