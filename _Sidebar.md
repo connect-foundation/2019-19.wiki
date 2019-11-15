@@ -78,7 +78,7 @@
 <summary>학습</summary>
 
 - [Webpack, Babel 구성 및 설정](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-Webpack,-Babel-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%84%A4%EC%A0%95)
-- [비디오 스트리밍을 위한 인프라](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-%EB%B9%84%EB%94%94%EC%98%A4-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B8%ED%94%84%EB%9D%BC)
+- [비디오 스트리밍 인프라](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-%EB%B9%84%EB%94%94%EC%98%A4-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B8%ED%94%84%EB%9D%BC)
 - [elastic search를 위한 인프라](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%95%99%EC%8A%B5%5D-elastic-search-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 
 </details>
