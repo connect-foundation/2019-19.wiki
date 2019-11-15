@@ -1,5 +1,3 @@
-# [기술 공유] week2
-
 ### Webpack, Babel
 
 #### create-react-app vs 직접 webpack, babel 설정
