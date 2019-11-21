@@ -40,6 +40,7 @@
 - [2019.11.18 월](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.18-(%EC%9B%94))
 - [2019.11.19 화](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.19-(%ED%99%94))
 - [2019.11.20 수](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.20-(%EC%88%98))
+- [2019.11.21 목](https://github.com/connect-foundation/2019-19/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-11.21-(%EB%AA%A9))
 </details>
 
 <details>
