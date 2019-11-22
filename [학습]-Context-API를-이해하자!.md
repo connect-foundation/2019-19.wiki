@@ -6,6 +6,7 @@
 2. 예컨대 전체 Theme을 하위 컴포넌트들에서 사용한다던지...
 3. 전역변수를 사용할 수도 있고 / 구독할 수도 있다.
 
+```jsx
         // context를 사용하면 모든 컴포넌트를 일일이 통하지 않고도
         // 원하는 값을 컴포넌트 트리 깊숙한 곳까지 보낼 수 있습니다.
         // light를 기본값으로 하는 테마 context를 만들어 봅시다.
@@ -42,7 +43,7 @@
             return <Button theme={this.context} />;
           }
         }
-
+```
 ***React.createContext***
 
 - Context 객체를 구독하고 있는 컴포넌트를 렌더링할 때, React는 트리 상위에서 가장 가까이 있는 짝이 맞는 Provider로부터 현재값을 읽음
@@ -57,15 +58,15 @@
 1. render props를 사용하는 것보다 훨씬 편함
 2. 사용방법
     1. [Context정의] createContext로 context객체 생성
-
+```jsx
             // StayContext.js
             import React, { createContext } from 'react';
             const StayContext = createContext();
-
+```
     2. [Context정의] context객체의 Provider를 이용해서 props.children을 렌더링하는 provider역할 객체 생성
 
         → render props를 사용할 때와 달리, Consumer는 export하지 않아도 된다.
-
+```jsx
             // StayContext.js
             function StayProvider(props) {
               const value = {
@@ -80,9 +81,9 @@
             }
             
             export { StayContext, StayProvider }
-
+```
     3. [context 제공범위설정] context를 사용할 범위를 Provider로 감싸준다.
-
+```jsx
             // 최상단 컴포넌트 App.js에서 설정한 경우
             function App() {
               return (
@@ -97,9 +98,9 @@
                 </ThemeProvider>
               );
             }
-
+```
     4. [context 사용] context를 불러와 value에서 필요한 객체를 불러와 사용한다.
-
+```javascript
             // PriceModal.js
             import React, { useContext } from 'react';
             import { StayContext } from '../Context/StayContext';
@@ -111,11 +112,11 @@
                     <button onClick={() => { addFilter(); } />
             	  );
             }
-
+```
 ***[ContextObjectName].Provider***
-
+```jsx
     <MyContext.Provider value={/* 어떤 값 */}>
-
+```
 - Context 오브젝트에 포함된 React 컴포넌트인 Provider
 
     → context를 구독하는 컴포넌트들에게 context의 변화를 알리는 역할
@@ -133,7 +134,7 @@
     - Page에 userLink를 정의하고 자식 컴포넌트들에 props로 전달한다
     - 필요할 때 props에서 조회해서 사용한다
     - 제어의 역전!
-
+```javascript
         function Page(props) {
           const user = props.user;
           const userLink = (
@@ -152,7 +153,7 @@
         <NavigationBar userLink={...} />
         // ... 그 아래에 ...
         {props.userLink}
-
+```
 2. pros.children
     - 상위 컴포넌트에서 하위 컴포넌트 내에 다른 element를 삽입하여 렌더링하는 경우
     - 하위 컴포넌트에서 props.children를 이용하여 그의 하위 컴포넌트에 또 전달할 수 있다.
