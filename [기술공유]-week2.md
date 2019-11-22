@@ -14,17 +14,29 @@
 ### Elastic Search
 
 
-[출처 URL](https://geniedev.tistory.com/6)
-![](https://i.imgur.com/lrtxnaP.png)
-
-MYSQL 과 ELASTIC SEARCH 연동할 때 logstash 를 사용하여 편하게 json으로 가공할 수 있다.
-
 ### elastic search data sync 방법에 대해 
 
 #### 실시간으로 데이터 싱크하기 ( sync )
-    - 건바이건으로 엘라스틱서치 데이터를 갱신하
+    - 건바이건으로 엘라스틱서치 데이터를 갱신함
 #### 배치로 데이터 싱크하기 ( async )
     - Bulk API로 한 번의 API 호출로 여러 문서를 업데이트할 수 있게 해준다.
+
+
+
+mysql => logstash => elastic search 구조로 migration
+1. elasticsearch.yml => elasticsearch cluster, node값 설정
+2. logstash.yml => path.data 수정
+3. logstash-mysql.conf => filter를 사용해서 input => mysql data => output (json file) 구조로 출력
+4. object_storage.js => logstash로 bulk 값으로 받아온 json을 object storage에 연동작업 하는 코드
+5. logstash_init.sh => 쉘스크립트로 수행하도록 구현함. 
+
+![migration](https://user-images.githubusercontent.com/12872904/69225171-38eef700-0bc1-11ea-8f09-73d5867364f3.png)
+
+
+
+
+[출처 URL](https://geniedev.tistory.com/6)
+![](https://i.imgur.com/lrtxnaP.png)
 
 
 [출처 URL](https://americanopeople.tistory.com/274)
