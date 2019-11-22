@@ -22,6 +22,18 @@
     - Bulk API로 한 번의 API 호출로 여러 문서를 업데이트할 수 있게 해준다.
 
 
+![migration](https://user-images.githubusercontent.com/12872904/69225171-38eef700-0bc1-11ea-8f09-73d5867364f3.png)
+
+
+
+
+[출처 URL](https://geniedev.tistory.com/6)
+![](https://i.imgur.com/lrtxnaP.png)
+
+
+[출처 URL](https://americanopeople.tistory.com/274)
+
+
 
 mysql => logstash => elastic search 구조로 migration
 1. elasticsearch.yml => elasticsearch cluster, node값 설정
@@ -115,16 +127,6 @@ node object_storage.js
 
 
 
-![migration](https://user-images.githubusercontent.com/12872904/69225171-38eef700-0bc1-11ea-8f09-73d5867364f3.png)
-
-
-
-
-[출처 URL](https://geniedev.tistory.com/6)
-![](https://i.imgur.com/lrtxnaP.png)
-
-
-[출처 URL](https://americanopeople.tistory.com/274)
 
 ### Streaming 
 ***개발하면서 겪었던 어려운 점***
