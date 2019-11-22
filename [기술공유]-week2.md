@@ -27,6 +27,34 @@ mysql => logstash => elastic search 구조로 migration
 1. elasticsearch.yml => elasticsearch cluster, node값 설정
 2. logstash.yml => path.data 수정
 3. logstash-mysql.conf => filter를 사용해서 input => mysql data => output (json file) 구조로 출력
+
+
+```conf
+input {
+        jdbc {
+                jdbc_connection_string => "jdbc:mysql://localhost:3306/db_name?useTimezone=true&useLegacyDatetimeCode=false&serverTimezone=UTC"
+                jdbc_user => "id"
+                jdbc_password => "password"
+                jdbc_driver_library => ""
+                jdbc_driver_class => ""
+                statement => "SELECT * FROM videos"
+        }
+}
+output {
+        stdout { codec => json_lines }
+        elasticsearch {
+                hosts => "localhost:9200"
+                index => "netflix-db-server"
+                document_type => "data"
+        }
+        file {
+                path => "/usr/share/logstash/bin/out.json"
+        }
+}
+
+
+```
+
 4. object_storage.js => logstash로 bulk 값으로 받아온 json을 object storage에 연동작업
 ```javascript
 
@@ -69,7 +97,23 @@ const S3 = new AWS.S3({
 
 ```
 5. logstash_init.sh => 쉘스크립트를 사용하여 자동 수행하도록 구현함. 
-6. crontab 등록 => 
+
+```bash
+#!/bin/bash
+
+cd /usr/share/logstash/bin
+./logstash -f logstash-mysql.conf --path.data /usr/share/logstash/data/1
+node object_storage.js
+```
+
+6. crontab 등록 
+
+
+```
+* * * * * /usr/share/logstash/bin/init_logstash.sh
+```
+
+
 
 ![migration](https://user-images.githubusercontent.com/12872904/69225171-38eef700-0bc1-11ea-8f09-73d5867364f3.png)
 
