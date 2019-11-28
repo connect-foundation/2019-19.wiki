@@ -1,6 +1,6 @@
 ## React-router
 1. react-router도 컨텍스트이다.
-2. <Router>가 Provider의 역할을 하는듯!
+2. `<Router>`가 Provider의 역할을 하는듯!
 3. 따라서 Routes.js에서 history를 불러와서 사용할 수 없다.
     - <Router>를 리턴하는 컴포넌트 파일에서는 history를 사용할 수 없다.
     - 아직 React-router context가 정의되어있지 않은 영역이기 때문
