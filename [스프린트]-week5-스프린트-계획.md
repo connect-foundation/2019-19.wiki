@@ -33,6 +33,7 @@
     - 테스트 목적: 사용자가 원하는 영화이름을 검색하여 쉽게 영화를 찾을 수 있음
     - 테스트 상황: 사용자가 영화를 찾고 싶을 때
     - 시나리오 진행에 필요한 값: 
-    - 시나리오 진행 필요 조건: ElasticSearch에 인덱싱되고 문서등록이 된 영화데이터가 있어야함
-                           ngram써서 tokenizer값으로 digit, little,white space값 분리
+    - 시나리오 진행 필요 조건
+        - ElasticSearch에 인덱싱되고 문서등록이 된 영화데이터가 있어야함
+        - ngram써서 tokenizer값으로 digit, little,white space값 분리
     - 시나리오 완료 시 보장 결과: 해당 상세 영화정보 보여주는 페이지
