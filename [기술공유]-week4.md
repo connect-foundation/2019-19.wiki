@@ -6,7 +6,7 @@
 - KKambi의 경우 <video />가 아닌 [React-player](https://github.com/CookPete/react-player)를 사용해서 구현
 
 ### 탐색바 구현하기
-```
+```jsx
 let seeking = false; // seeking slider를 움직이는 중인지?
 const toggleSeeking = () => {
   seeking = !seeking;
@@ -51,7 +51,7 @@ const Player = ({ match }) => {
 - 원리는 간단하지만, 브라우저에 따라 서로 다른 이름의 메소드를 호출해야 한다.
 - 풀스크린을 해달라는 request를 브라우저에 따라 분기하여 호출해야 하므로 귀찮다.
 - 라이브러리를 쓰면 편하다! [screenfull 패키지](https://www.npmjs.com/package/screenfull)
-  ```
+  ```jsx
   // Fullscreen Event Handler
   const handleClickFullscreen = () => {
     if (screenfull.isEnabled) {
