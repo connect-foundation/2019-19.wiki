@@ -1,4 +1,3 @@
-# `Client-Server`에서 `KKambi`가 구현한 부분
 ## Global Style 적용 (Styled Component 이용)
 - `Root.js`에 구현
 - reset css처럼 전역으로 적용하고 싶은 스타일이 있을 때! (폰트, body, focus요소 등)
