@@ -4,9 +4,8 @@
 - reset css처럼 전역으로 적용하고 싶은 스타일이 있을 때! (폰트, body, focus요소 등)
 
 ## ThemeProvider 적용 (Styled Component 이용)
-- `Root.js`를 보면 이해할 수 있습니다.
-- `styles/theme.js`에 구현
-- Style계의 Context라고 생각!
+- `Root.js`를 보면 Stlye계의 Context임을 알 수 있습니다.
+- 사용하는 값들을 `styles/theme.js`에 구현
 - 자주 사용하는 스타일 요소(메인컬러 값이라던지, 특정 쉐도우박스라던지)를 Context처럼 어느 곳에서든 쓸 수 있어요.
 - 현재 넷플릭스메인컬러 / 슬라이더컬러 2개 적용중
 
