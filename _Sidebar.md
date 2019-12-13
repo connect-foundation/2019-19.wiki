@@ -21,7 +21,7 @@
 - [week2](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-week2)
 - [week3](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-week3)
 - [week4](https://github.com/connect-foundation/2019-19/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-week4)
-- [Week7 기술공유](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week2)
+- [week7](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week2)
 </details>
 
 
