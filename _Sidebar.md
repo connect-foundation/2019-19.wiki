@@ -124,5 +124,7 @@
 </details>
 
 <details>
-<summary>기술공유 7주차</summary>
+<summary>기술공유</summary>
+
+- [Week7 기술공유](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week2)
 </details>
