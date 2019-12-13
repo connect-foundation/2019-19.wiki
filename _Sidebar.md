@@ -122,3 +122,7 @@
 - [Week4 팀 회고](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week4)
 - [Week5 팀 회고](https://github.com/connect-foundation/2019-19/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Week5)
 </details>
+
+<details>
+<summary>기술공유 7주차</summary>
+</details>
